@@ -1,82 +1,81 @@
-<h1 align="center">Hi 👋, I'm Lucas Castro</h1>
-<h3 align="center">Computer Engineering Student at UFRB</h3>
-
+<!-- ============ $ whoami ============ -->
 <p align="center">
-  Passionate about software development, backend systems, and technology that solves real problems.
+  <img src="assets/terminal.svg" width="100%" alt="lucas@neon-grid:~$ whoami — Lucas Castro" />
 </p>
 
----
+<!-- ✏️ Troque os "#" pelas suas URLs -->
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZjZWUwYSIvPjxyZWN0IHg9IjUuNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSI5IiBmaWxsPSIjMGQxMTE3Ii8+PGNpcmNsZSBjeD0iNyIgY3k9IjYuNSIgcj0iMS44IiBmaWxsPSIjMGQxMTE3Ii8+PHBhdGggZD0iTTEwLjggOS41aDIuOXYxLjNjLjUtLjkgMS42LTEuNiAzLTEuNiAyLjYgMCAzLjMgMS43IDMuMyA0djUuM2gtM3YtNC43YzAtMS4xLS4zLTItMS41LTJzLTEuNy45LTEuNyAydjQuN2gtM3oiIGZpbGw9IiMwZDExMTciLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/portf%C3%B3lio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=fcee0a" alt="Portfólio" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=fcee0a" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Rul3ss&label=visitas&color=0d1117&style=for-the-badge" alt="Visitas" />
+</p>
 
-###  About Me
+<br/>
 
--  Computer Engineering student at **UFRB**
-- Contributed to the development of : https://acessofacil.ness.dev.br
+<!-- ============ 01. sobre_mim() ============ -->
+<img src="assets/h-sobre_mim.svg" width="100%" alt="01. sobre_mim()" />
 
----
+<img src="assets/editor.svg" width="46%" align="right" alt="lucas.module.ts" />
 
-### 📊 GitHub Stats
+<a href="https://github.com/Rul3ss">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=1000&color=FCEE0A&width=420&height=26&lines=%3E+Desenvolvedor+Full+Stack;%3E+Foco+em+Back-end+com+NestJS;%3E+Engenharia+da+Computa%C3%A7%C3%A3o+%2B+IA;%3E+Rolando+d20+nas+horas+vagas" alt="Texto digitando" />
+</a>
 
-<div align="center">
-  <img 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rul3ss&theme=dracula"
-    height="180"
-  />
-  <img 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rul3ss&theme=dracula"
-    height="180"
-  />
-</div>
+Sou desenvolvedor Full Stack e trabalho com NestJS no back-end e React no front-end. No meu dia a dia, construo as telas e também as APIs que as alimentam, então atuo de forma direta nas duas frentes.
 
+Venho me aprofundando em inteligência artificial e em como aplicá-la em sistemas para automatizar e melhorar tarefas.
 
+Gosto de usar a computação para resolver problemas reais. Muitas das minhas ideias surgem de dificuldades que vejo no cotidiano de pessoas próximas, e passo boa parte do meu tempo programando e pensando em ferramentas para resolvê-las.
 
+Busco sempre participar de projetos que me façam crescer e onde eu possa contribuir de forma prática com casos reais.
 
----
+- Estudante de **Engenharia da Computação**
+- Estudando **Inteligência Artificial**
+- Nas horas vagas, jogando **RPG** 🎲
 
-###  Tech Stack
+<br clear="right"/>
+<br/>
 
-<div align="center">
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="35" alt="Java"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="35" alt="Spring"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="35" alt="NestJS"/>
-  <img width="20"/>
+<!-- ============ 02. stack() ============ -->
+<img src="assets/h-stack.svg" width="100%" alt="02. stack()" />
 
-  <!-- Frontend / Fullstack -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="35" alt="TypeScript"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="JavaScript"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" alt="React"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="HTML5"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="CSS3"/>
-  <img width="20"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,postgres,docker,jest,react,vite,tailwind,js,html,css,py,java,c,latex,git,linux&theme=dark&perline=9" alt="Stack: Node.js, NestJS, TypeScript, Postgres, Docker, Jest, React, Vite, Tailwind, JavaScript, HTML, CSS, Python, Java, C, LaTeX, Git, Linux" />
+</p>
 
-  <!-- Others -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" alt="MySQL"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" alt="Python"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="35" alt="Kotlin"/>
-  <img width="15"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="35" alt="Android Studio"/>
-</div>
+<br/>
 
+<!-- ============ 03. projetos() ============ -->
+<img src="assets/h-projetos.svg" width="100%" alt="03. projetos()" />
 
+<p align="center">
+  <a href="https://github.com/Rul3ss/vivialert"><img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/repo-1.svg" alt="ViviAlert" /></a>
+  <a href="https://github.com/Rul3ss/dndCompo"><img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/repo-2.svg" alt="dndCompo" /></a>
+  <a href="https://github.com/Rul3ss/GyMaster"><img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/repo-3.svg" alt="GyMaster" /></a>
+  <a href="https://github.com/Rul3ss/FPGCAR"><img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/repo-4.svg" alt="FPGCAR" /></a>
+</p>
 
+<br/>
 
----
+<!-- ============ 04. estatisticas() ============ -->
+<img src="assets/h-estatisticas.svg" width="100%" alt="04. estatisticas()" />
 
-### 🌐 Connect with Me
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/stats.svg" alt="Estatísticas" />
+  <img width="49%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/langs.svg" alt="Linguagens mais usadas" />
+</p>
 
-<div align="center">
-  <a href="https://www.instagram.com/lucaztroz/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35"/>
-  </a>
-  <a href="https://www.linkedin.com/in/lucaztroz/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
-  </a>
-</div>
+<br/>
+
+<!-- ============ 05. contribuicoes() ============ -->
+<img src="assets/h-contribuicoes.svg" width="100%" alt="05. contribuicoes()" />
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Rul3ss/Rul3ss/output/contribuicoes.svg" alt="Contribuições do último ano em binário" />
+</p>
+
+<!-- ============ $ exit ============ -->
+<p align="center">
+  <img src="assets/rodape.svg" width="100%" alt="Valeu pela visita!" />
+</p>

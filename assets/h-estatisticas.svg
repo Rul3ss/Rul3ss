@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="04. estatisticas()"><title>04. estatisticas()</title><style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+.o{opacity:0;animation:o .01s linear forwards}
+@keyframes o{to{opacity:1}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+  .o{opacity:1}
+  .tp{display:none}
+}
+
+.draw{transform-box:fill-box;transform-origin:left;animation:dr 1.2s cubic-bezier(.6,0,.2,1) .2s both}
+@keyframes dr{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style><path d="M15,1 H999 V49 L985,63 H1 V15 Z" fill="#0b0b0b" stroke="#2a2a2a" stroke-width="2"/><path d="M15,1 H84 L68,63 H1 V15 Z" fill="#fcee0a"/><text x="22" y="41" font-size="24" font-weight="800" fill="#0b0b0b">04</text><text x="96" y="40" font-size="22" font-weight="700"><tspan fill="#7a7a7a">// </tspan><tspan fill="#e6e6e6">ESTATISTICAS</tspan><tspan fill="#00f0ff">()</tspan></text><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#fcee0a"/><stop offset="1" stop-color="#fcee0a" stop-opacity="0"/></linearGradient></defs><rect x="344.4" y="32" width="545.6" height="2" fill="url(#lg)" class="draw"/><text x="976" y="38" font-size="12" fill="#7a7a7a" text-anchor="end">[SEC_04]</text><defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.03"/></pattern></defs><rect width="1000" height="64" fill="url(#sl)" pointer-events="none"/></svg>

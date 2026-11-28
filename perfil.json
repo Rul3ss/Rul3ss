@@ -1,0 +1,31 @@
+{
+  "usuario": "Rul3ss",
+  "nome": "Lucas Castro",
+  "ocultar_linguagens": [],
+  "projetos": [
+    {
+      "repo": "vivialert",
+      "titulo": "ViviAlert",
+      "descricao": "Monitor de preços de passagens aéreas que avisa pelo Telegram quando o valor chega no alvo.",
+      "stack": ["NestJS", "TypeORM", "Postgres", "React", "Docker"]
+    },
+    {
+      "repo": "dndCompo",
+      "titulo": "dndCompo",
+      "descricao": "Companheiro para mesas de RPG.",
+      "stack": ["NestJS", "JWT", "Postgres", "React", "i18n"]
+    },
+    {
+      "repo": "GyMaster",
+      "titulo": "GyMaster",
+      "descricao": "App mobile de treinos (em construção).",
+      "stack": ["React Native", "Expo", "NativeWind"]
+    },
+    {
+      "repo": "FPGCAR",
+      "titulo": "FPGCAR",
+      "descricao": "Jogo de corrida rodando numa FPGA.",
+      "stack": ["Verilog", "FPGA"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-label="Valeu pela visita!"><title>Valeu pela visita!</title><style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+.o{opacity:0;animation:o .01s linear forwards}
+@keyframes o{to{opacity:1}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+  .o{opacity:1}
+  .tp{display:none}
+}
+</style><path d="M19,1 H999 V111 L981,129 H1 V19 Z" fill="#0b0b0b" stroke="#333333" stroke-width="2"/><text x="30" y="46" font-size="17"><tspan fill="#a0a0a0">lucas@neon-grid</tspan><tspan fill="#7a7a7a">:</tspan><tspan fill="#00f0ff">~</tspan><tspan fill="#7a7a7a">$ </tspan><tspan fill="#e6e6e6">exit</tspan></text><text x="30" y="80" font-size="17"><tspan fill="#ff003c">[ CONEXÃO ENCERRADA ] </tspan><tspan fill="#e6e6e6">valeu pela visita, volte sempre ;)</tspan></text><rect x="607.2" y="65" width="10" height="19" fill="#fcee0a" class="cur"/><text x="970" y="80" font-size="13" fill="#7a7a7a" text-anchor="end">[ processo finalizado com código 0 ]</text><defs><pattern id="hz" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="14" fill="#fcee0a"/></pattern></defs><rect x="30" y="100" width="220" height="10" fill="url(#hz)" opacity=".9"/><rect x="262" y="104" width="708" height="2" fill="#2a2a2a"/><defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.03"/></pattern></defs><rect width="1000" height="130" fill="url(#sl)" pointer-events="none"/></svg>
