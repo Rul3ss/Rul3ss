@@ -5,9 +5,9 @@
 
 <!-- ✏️ Troque os "#" pelas suas URLs -->
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZjZWUwYSIvPjxyZWN0IHg9IjUuNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSI5IiBmaWxsPSIjMGQxMTE3Ii8+PGNpcmNsZSBjeD0iNyIgY3k9IjYuNSIgcj0iMS44IiBmaWxsPSIjMGQxMTE3Ii8+PHBhdGggZD0iTTEwLjggOS41aDIuOXYxLjNjLjUtLjkgMS42LTEuNiAzLTEuNiAyLjYgMCAzLjMgMS43IDMuMyA0djUuM2gtM3YtNC43YzAtMS4xLS4zLTItMS41LTJzLTEuNy45LTEuNyAydjQuN2gtM3oiIGZpbGw9IiMwZDExMTciLz48L3N2Zz4=" alt="LinkedIn" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/portf%C3%B3lio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=fcee0a" alt="Portfólio" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=fcee0a" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/lucaztroz/"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZjZWUwYSIvPjxyZWN0IHg9IjUuNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSI5IiBmaWxsPSIjMGQxMTE3Ii8+PGNpcmNsZSBjeD0iNyIgY3k9IjYuNSIgcj0iMS44IiBmaWxsPSIjMGQxMTE3Ii8+PHBhdGggZD0iTTEwLjggOS41aDIuOXYxLjNjLjUtLjkgMS42LTEuNiAzLTEuNiAyLjYgMCAzLjMgMS43IDMuMyA0djUuM2gtM3YtNC43YzAtMS4xLS4zLTItMS41LTJzLTEuNy45LTEuNyAydjQuN2gtM3oiIGZpbGw9IiMwZDExMTciLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <!--<a href="#"><img src="https://img.shields.io/badge/portf%C3%B3lio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=fcee0a" alt="Portfólio" /></a>-->
+  <!--<a href="#"><img src="https://img.shields.io/badge/instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=fcee0a" alt="Instagram" /></a>-->
   <img src="https://komarev.com/ghpvc/?username=Rul3ss&label=visitas&color=0d1117&style=for-the-badge" alt="Visitas" />
 </p>
 
