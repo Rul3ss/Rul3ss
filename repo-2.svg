@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="160" viewBox="0 0 490 160" role="img" aria-label="Projeto dndCompo"><title>Projeto dndCompo</title><style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace;white-space:pre}
+.o{opacity:0;animation:o .01s linear forwards}
+@keyframes o{to{opacity:1}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+  .o{opacity:1}
+  .tp{display:none}
+}
+</style><path d="M17,1 H489 V143 L473,159 H1 V17 Z" fill="#0b0b0b" stroke="#333333" stroke-width="2"/><path d="M1,17 L17,1 H60 L48,9 H11 L1,25 Z" fill="#fcee0a"/><text x="468" y="26" font-size="11" fill="#7a7a7a" text-anchor="end">[PRJ_02]</text><text x="22" y="46" font-size="19" font-weight="800"><tspan fill="#7a7a7a">▸ </tspan><tspan fill="#fcee0a">dndCompo</tspan></text><text x="22" y="70" font-size="13" fill="#e6e6e6">Companheiro para mesas de RPG.</text><path d="M27,104 H77.6 V119 L72.6,124 H22 V109 Z" fill="none" stroke="#2a2a2a"/><text x="49.8" y="118" font-size="11" fill="#a0a0a0" text-anchor="middle">NestJS</text><path d="M88.6,104 H119.39999999999999 V119 L114.39999999999999,124 H83.6 V109 Z" fill="none" stroke="#2a2a2a"/><text x="101.5" y="118" font-size="11" fill="#a0a0a0" text-anchor="middle">JWT</text><path d="M130.39999999999998,104 H194.2 V119 L189.2,124 H125.39999999999999 V109 Z" fill="none" stroke="#2a2a2a"/><text x="159.8" y="118" font-size="11" fill="#a0a0a0" text-anchor="middle">Postgres</text><path d="M205.2,104 H249.2 V119 L244.2,124 H200.2 V109 Z" fill="none" stroke="#2a2a2a"/><text x="224.7" y="118" font-size="11" fill="#a0a0a0" text-anchor="middle">React</text><path d="M260.2,104 H297.59999999999997 V119 L292.59999999999997,124 H255.2 V109 Z" fill="none" stroke="#2a2a2a"/><text x="276.4" y="118" font-size="11" fill="#a0a0a0" text-anchor="middle">i18n</text><text x="22" y="146" font-size="12"><tspan fill="#00f0ff">★ 0</tspan><tspan fill="#7a7a7a">   ◆ </tspan><tspan fill="#e6e6e6">TypeScript</tspan></text><text x="468" y="146" font-size="12" fill="#7a7a7a" text-anchor="end">abrir repo ↗</text><defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.03"/></pattern></defs><rect width="490" height="160" fill="url(#sl)" pointer-events="none"/></svg>
